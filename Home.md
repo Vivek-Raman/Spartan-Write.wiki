@@ -44,4 +44,6 @@ It also provides a Sidecar API for the frontend to interact with the binaries.
 **Frontend**
 - Javascript
 - `React` for frontend development.
+- `Tailwind CSS` for styling.
+- `ShadCN` for reusable and accessible UI components.
 - `Tauri` for application packaging.
