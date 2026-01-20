@@ -4,6 +4,23 @@ The application is built as two separate modules: the backend and the frontend.
 The backend is responsible for performing all of the file changes and AI interactions.
 The frontend is the interface that the user sees and manipulates.
 
+```mermaid
+sequenceDiagram
+    participant User
+    box Latex Doc Builder
+        participant Frontend
+        participant Backend
+    end
+    participant LLM
+
+    User->>+Frontend: Requests a change in the document
+    Frontend->>+Backend: Invokes using credentials
+    Backend->>+LLM: Asks AI to make the change
+    LLM->>-Backend: AI returns steps to change doc
+    Backend->>-Frontend: Document updated
+    Frontend->>-User: Refreshes to see updated document
+```
+
 ## Backend
 
 The backend is built using Python.
