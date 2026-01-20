@@ -1,5 +1,3 @@
-# Architecture
-
 The application is built as two separate modules: the backend and the frontend.
 The backend is responsible for performing all of the file changes and AI interactions.
 The frontend is the interface that the user sees and manipulates.
