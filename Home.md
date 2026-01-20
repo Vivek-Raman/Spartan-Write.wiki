@@ -1,2 +1,3 @@
 - [[Architecture]]
 - [[Tech stack]]
+- [[Project structure]]
