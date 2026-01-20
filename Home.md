@@ -1,14 +1,10 @@
-# Latex Builder
-
-## Architecture
+# Architecture
 
 The application is built as two separate modules: the backend and the frontend.
 The backend is responsible for performing all of the file changes and AI interactions.
 The frontend is the interface that the user sees and manipulates.
 
-## Tech stack
-
-### Backend
+## Backend
 
 The backend is built using Python.
 - It is a CLI tool built using the `click` library.
@@ -18,7 +14,7 @@ The backend is built using Python.
 
 The CLI tool is bundled using `pyinstaller`, which creates a standalone binary executable file.
 
-### Frontend
+## Frontend
 
 The frontend is a native desktop app built using Tauri, a cross-platform native application development framework.
 - The interface is built on top of Tauri using React.
@@ -26,7 +22,7 @@ The frontend is a native desktop app built using Tauri, a cross-platform native 
 
 Tauri has powerful packaging options, enabling easy integration of the two modules. 
 
-### Integration
+## Integration
 
 Tauri has a provision to bundle and interact with external binaries called Sidecar.
 It also provides a Sidecar API for the frontend to interact with the binaries.
@@ -35,3 +31,17 @@ It also provides a Sidecar API for the frontend to interact with the binaries.
 - The binary is copied into the Tauri codebase.
 - Tauri creates a package and bundles the binary along with the UI.
 - The final output is an installable program that includes the backend program within itself.
+
+# Tech stack
+
+**Backend**
+- Python
+- `click` for CLI interface.
+- `platformdirs` for storing config info.
+- `os` for file operations.
+- `pydantic-ai` for agentic AI operations.
+
+**Frontend**
+- Javascript
+- `React` for frontend development.
+- `Tauri` for application packaging.
