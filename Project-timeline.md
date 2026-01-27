@@ -4,3 +4,4 @@
 
 **Completed build - March 2**
 - Ready to distribute
+- All known issues resolved or mitigated
