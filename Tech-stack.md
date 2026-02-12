@@ -1,10 +1,9 @@
 ## Backend
 
 - Python
-- `click` for CLI interface.
-- `platformdirs` for storing config info.
+- `platformdirs` and `tomlkit` for storing config info.
 - `os` for file operations.
-- `pydantic-ai` for agentic AI operations.
+- `langgraph` for agentic AI operations.
 
 ## Frontend
 
