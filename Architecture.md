@@ -22,12 +22,12 @@ sequenceDiagram
 ## Backend
 
 The backend is built using Python.
-- It is a CLI tool built using the `click` library.
+- It is a FastAPI server built using the `click` library.
 - It uses `platformdirs` to store user configuration.
-- `pydantic-ai` is used to interact with an LLM and incorporate agentic tooling.
+- `langgraph` is used to interact with an LLM and incorporate agentic tooling.
 - It performs file reads and writes using Python's native `os` library.
 
-The CLI tool is bundled using `pyinstaller`, which creates a standalone binary executable file.
+The server is bundled using `pyinstaller`, which creates a standalone binary executable file.
 
 ## Frontend
 
