@@ -1,4 +1,4 @@
-- `./editor-cli/` - Contains the command line tool that hosts all of the logic related to config, chat, and project management.
-- `./editor-gui/` - Hosts the user interface powered by Tauri that invokes the CLI to perform actions.
+- `./editor-cli/` - Contains the FastAPI server that hosts all of the logic related to config, chat, and project management.
+- `./editor-gui/` - Hosts the user interface powered by Tauri that invokes the server to perform actions.
 - `./Makefile` - Contains command aliases for improved development experience.
 - `./build.py` - Defines the build pipeline outlined in [[Architecture]].
