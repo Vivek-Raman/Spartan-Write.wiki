@@ -1,4 +1,4 @@
-The application is built as two separate modules: the backend and the frontend.
+The application is built as two separate modules: the [[Backend]] and the [[Frontend]].
 The backend is responsible for performing all of the file changes and AI interactions.
 The frontend is the interface that the user sees and manipulates.
 
@@ -21,7 +21,7 @@ sequenceDiagram
 
 ## Backend
 
-The backend is built using Python.
+The backend is built using Python (see [[Tech-stack]]).
 - It is a FastAPI server built using the `click` library.
 - It uses `platformdirs` to store user configuration.
 - `langgraph` is used to interact with an LLM and incorporate agentic tooling.
