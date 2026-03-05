@@ -9,7 +9,7 @@
 - **[[Frontend]]**: User guide and contribution notes for the Tauri/React app.
 - **[[Benchmark]]**: How to run and interpret benchmark results.
 
-### Flows
+## Flows
 
 - [[Authentication|Authentication-workflow]]
 - [[Cloud AI|Cloud-AI]]
