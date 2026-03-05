@@ -1,4 +1,4 @@
-### [Home](Home)
+### [[Home]]
 
 - [[Architecture]]
 - [[Tech stack]]
@@ -10,3 +10,8 @@
 - [[Backend]]
 - [[Frontend]]
 - [[Benchmark]]
+
+### Flows
+
+- [[Authentication-workflow]]
+- [[Cloud-AI]]
