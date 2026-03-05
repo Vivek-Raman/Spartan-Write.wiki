@@ -13,5 +13,5 @@
 
 ### Flows
 
-- [[Authentication-workflow]]
-- [[Cloud-AI]]
+- [[Authentication|Authentication-workflow]]
+- [[Cloud AI|Cloud-AI]]
