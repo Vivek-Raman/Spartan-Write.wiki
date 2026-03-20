@@ -10,7 +10,7 @@ sequenceDiagram
     R->>C: POST /copilotkit (User Prompt + JWT)
     C->>C: Verify JWT & Domain
     C->>OR: Call LLM with Tool Definitions
-    OR-->>C: Returns Tool Call (e.g., "write_contents_to_file")
+    OR-->>C: Returns Tool Call
     C-->>R: Stream Tool Execution Request
     
     R->>S: POST /tools/search (Local execution)
