@@ -3,8 +3,8 @@ LangGraph agent defined in the cloud server. Authenticated chat requests are ini
 ```mermaid
 sequenceDiagram
     participant R as React (Tauri)
-    participant S as Sidecar (Local FastAPI)
-    participant C as Cloud (LangGraph + CopilotKit)
+    participant S as Sidecar (Local)
+    participant C as Cloud (LangGraph)
     participant OR as OpenRouter (LLM)
 
     R->>C: POST /copilotkit (User Prompt + JWT)
